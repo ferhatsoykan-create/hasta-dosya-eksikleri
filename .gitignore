@@ -1,0 +1,7 @@
+# Hasta verisi depoya girmesin
+*.xls
+*.xlsx
+*.xlsm
+*.csv
+*.pdf
+*.txt
